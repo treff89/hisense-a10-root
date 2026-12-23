@@ -132,3 +132,7 @@ Don't relock the bootloader with a patched image installed. That's how you brick
 - A/B with virtual A/B; init_boot is 8 MB
 
 Again: do this at your own risk!! I take no responsibility for your bricked phone, sorry!
+
+## Licence
+
+[GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0) for this guide. The image files under Releases are not covered: the stock images are Hisense's, and Magisk is GPL-3.0.
